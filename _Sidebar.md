@@ -5,6 +5,6 @@
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-how-to-install-Yocto-Linux-into-eMMC" target="_blank">How to install Yocto Linux into eMMC</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-how-to-install-Yocto-Linux-into-eMMC" target="_blank">How to install Yocto Linux into SD Card</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-flash-u-boot-to-eMMC" target="_blank">How to flash u-boot to eMMC</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/04.-Known-issues" target="_blank">Known Issues</a></li>
+<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/05.-Known-issues" target="_blank">Known Issues</a></li>
 </ul>
 
