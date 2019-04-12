@@ -1,0 +1,1 @@
+<a href="https://www.adlinktech.com/en/Computer_on_Modules_SMARC.aspx" target="_blank">ADLINK SMARC Module </a>
