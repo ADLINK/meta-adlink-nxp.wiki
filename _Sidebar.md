@@ -2,6 +2,7 @@
 <Br>
 <ul>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/01.-Build-Yocto-Image" target="_blank">Build Yocto Images</a></li>
+<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/04.-How-to-install-Yocto-Linux-to-USB-DriveC" target="_blank">How to install Yocto Linux into USB drive</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-how-to-install-Yocto-Linux-into-eMMC" target="_blank">How to install Yocto Linux into eMMC</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Linux-into-SD-Card" target="_blank">How to install Yocto Linux into SD Card</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/04.-How-to-flash-u-boot-to-eMMC" target="_blank">How to flash u-boot to eMMC</a></li>
