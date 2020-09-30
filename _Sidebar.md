@@ -2,7 +2,6 @@
 <Br>
 <ul>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/01.-Build-Yocto-Image" target="_blank">Build Yocto Images</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/04.-How-to-install-Yocto-Image-to-USB-DriveC" target="_blank">How to install Yocto Image into USB drive</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-SD-Card" target="_blank">How to install Yocto Image into SD Card</a></li>
 <li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/05.-Known-issues" target="_blank">Known Issues</a></li>
 </ul>
