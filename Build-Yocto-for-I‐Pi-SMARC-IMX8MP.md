@@ -56,8 +56,7 @@ $ cd imx8mp-yocto-bsp
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-zeus -m adlink-lec-imx8mp-yocto-zeus_1v6.xml
 $ repo sync
-$ MACHINE=lec-imx8mp DISTRO=fsl-imx-wayland BUILD=<build_dir> source adlink-imx-setup-release.sh
-$ bitbake imx-image-multimedia
+$ MACHINE=lec-imx8mp DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
 
 **For hardknott**
@@ -65,14 +64,12 @@ $ bitbake imx-image-multimedia
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-hardknott -m adlink-lec-imx8mp-yocto-hardknott_1v5.xml
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
-$ bitbake imx-image-multimedia
 ```
 **For Kirkstone**
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mp-yocto-kirkstone_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
-$ bitbake imx-image-multimedia
 ```
   2.2 Required Setting in conf/local.conf 
 
@@ -82,6 +79,11 @@ $ vi <build_dir>/conf/local.conf
 # sets the LPDDR4 DRAM size, available options are: LPDDR4_2GB, LPDDR4_2GK, LPDDR4_4GB, LPDDR4_8GB
 UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 
+```
+  2.2 Build the image 
+
+```Shell
+$ bitbake imx-image-multimedia
 ```
 
   2.3 Image is generated as imx-image-multimedia-xxx.wic.bz2 in <build_dir>/tmp/deploy/image/lec-imx8mp/, use below command to unzip 
