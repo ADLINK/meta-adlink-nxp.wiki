@@ -3,20 +3,17 @@
 1.1 Recommended Hardware for the host
 
 - Intel Core-i7 Processor (>= 4 cores)
-- at least 8GB Memory
+- at least 8GB of Memory
 - at least 500GB Disk sapce
 - Ubuntu **18.04 LTS 64bit** or later version for Yocto Project Build
-- High speed network connectivity 
+- High-speed network connectivity 
 
 <br>
 
 &nbsp;1.2 Essential host Packages are required to be installed on your host :
 
 ```Shell
-$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
- build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
- xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
- pylint3 xterm
+$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint xterm zstd liblz4-tool curl git python-is-python3
 ```
 
 **Note:**
