@@ -50,18 +50,9 @@ $ mkdir imx8mm-yocto-bsp
 $ cd imx8mm-yocto-bsp
 ```
 
-   2.2 Start to download the source and build with the command below. 
+   2.2 Start to download the source and build with the command below.
 
-   2.2.1 Only build u-boot with the following commands. Please ignore this if you want to build the complete image.
-
-```Shell
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
-$ repo sync
-$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
-$ bitbake u-boot-imx
-```
-
-   2.2.2 Build u-boot, kernel and rootfs with the following commands:
+**For kirkstone**
 
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
@@ -80,7 +71,13 @@ UBOOT_EXTRA_CONFIGS = "DDR3L_2GB"
 
 ```
 
-  2.4 Image is generated as core-image-weston-xxx.wic.bz2 in <build_dr>/tmp/deploy/images/lec-imx8m/, use below command to unzip 
+  2.4 Build the image
+
+```Shell
+$ bitbake core-image-weston
+```
+
+  2.5 Image is generated as core-image-weston-xxx.wic.bz2 in <build_dr>/tmp/deploy/images/lec-imx8m/, use below command to unzip 
 
 ```Shell
 $ bunzip2 -dk -f core-image-weston-xxx.wic.bz2
