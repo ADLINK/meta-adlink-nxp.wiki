@@ -58,7 +58,6 @@ $ cd imx8mm-yocto-bsp
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
-$ bitbake core-image-weston
 ```
 
   2.3 Required Setting in conf/local.conf
