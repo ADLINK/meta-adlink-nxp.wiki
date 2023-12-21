@@ -57,7 +57,7 @@ $ cd imx8mm-yocto-bsp
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
 $ repo sync
-$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b kirkstone
+$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 $ bitbake u-boot-imx
 ```
 
@@ -66,7 +66,7 @@ $ bitbake u-boot-imx
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
 $ repo sync
-$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b kirkstone
+$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 $ bitbake core-image-weston
 ```
 
