@@ -5,7 +5,7 @@
 - Intel Core-i7 Processor (>= 4 cores)
 - at least 8GB of Memory
 - at least 500GB Disk sapce
-- Ubuntu **18.04 LTS 64bit** or later version for Yocto Project Build
+- Ubuntu **20.04 LTS 64bit** or later version for Yocto Project Build
 - High-speed network connectivity 
 
 <br>
@@ -43,11 +43,11 @@ $ git config --list
 
   **2. Fetch the source from the git location as below:**
 
-   2.1 please create the working directory. we're creating "imx-yocto-bsp" .
+   2.1 please create the working directory. we're creating "imx8mp-yocto-bsp" .
 
 ```Shell
-$ mkdir imx-yocto-bsp 
-$ cd imx-yocto-bsp
+$ mkdir imx8mp-yocto-bsp 
+$ cd imx8mp-yocto-bsp
 ```
 
    2.1 Start to download the source and build with the command below. 
