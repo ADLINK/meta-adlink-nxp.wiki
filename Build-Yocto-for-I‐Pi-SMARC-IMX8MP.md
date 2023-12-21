@@ -50,7 +50,7 @@ $ mkdir imx8mp-yocto-bsp
 $ cd imx8mp-yocto-bsp
 ```
 
-   2.1 Start to download the source and build with the command below. 
+   2.2 Start to download the source and build with the command below. 
 
 **For zeus**
 ```Shell
@@ -71,7 +71,7 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkst
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
-  2.2 Required Setting in conf/local.conf 
+  2.3 Required Setting in conf/local.conf 
 
 ```Shell
 $ vi <build_dir>/conf/local.conf
@@ -80,13 +80,13 @@ $ vi <build_dir>/conf/local.conf
 UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 
 ```
-  2.3 Build the image 
+  2.4 Build the image 
 
 ```Shell
 $ bitbake imx-image-multimedia
 ```
 
-  2.4 Image is generated as imx-image-multimedia-xxx.wic.bz2 in <build_dir>/tmp/deploy/image/lec-imx8mp/, use below command to unzip 
+  2.5 Image is generated as imx-image-multimedia-xxx.wic.bz2 in <build_dir>/tmp/deploy/image/lec-imx8mp/, use below command to unzip 
 
 ```Shell
 $ bunzip2 -dk -f imx-image-multimedia-xxx.wic.bz2
