@@ -80,13 +80,13 @@ $ vi <build_dir>/conf/local.conf
 UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 
 ```
-  2.2 Build the image 
+  2.3 Build the image 
 
 ```Shell
 $ bitbake imx-image-multimedia
 ```
 
-  2.3 Image is generated as imx-image-multimedia-xxx.wic.bz2 in <build_dir>/tmp/deploy/image/lec-imx8mp/, use below command to unzip 
+  2.4 Image is generated as imx-image-multimedia-xxx.wic.bz2 in <build_dir>/tmp/deploy/image/lec-imx8mp/, use below command to unzip 
 
 ```Shell
 $ bunzip2 -dk -f imx-image-multimedia-xxx.wic.bz2
