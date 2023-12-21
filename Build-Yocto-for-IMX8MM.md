@@ -59,24 +59,13 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkst
 $ repo sync
 $ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
-
-  2.3 Required Setting in conf/local.conf
-
-```Shell
-$ vi <build_dir>/conf/local.conf
-
-# sets the DDR3L DRAM size, available options are: DDR3L_1GB, DDR3L_2GB, DDR3L_4GB, DDR3L_4GB_MT
-UBOOT_EXTRA_CONFIGS = "DDR3L_2GB"
-
-```
-
-  2.4 Build the image
+  2.3 Build the image
 
 ```Shell
 $ bitbake core-image-weston
 ```
 
-  2.5 Image is generated as core-image-weston-xxx.wic.bz2 in <build_dr>/tmp/deploy/images/lec-imx8m/, use below command to unzip 
+  2.4 Image is generated as core-image-weston-xxx.wic.bz2 in <build_dr>/tmp/deploy/images/lec-imx8m/, use below command to unzip 
 
 ```Shell
 $ bunzip2 -dk -f core-image-weston-xxx.wic.bz2
