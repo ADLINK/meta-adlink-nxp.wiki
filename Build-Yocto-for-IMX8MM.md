@@ -62,13 +62,13 @@ $ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -
   2.3 Build the image
 
 ```Shell
-$ bitbake core-image-weston
+$ bitbake imx-image-multimedia
 ```
 
   2.4 Image is generated as core-image-weston-xxx.wic.bz2 in <build_dr>/tmp/deploy/images/lec-imx8m/, use below command to unzip 
 
 ```Shell
-$ bunzip2 -dk -f core-image-weston-xxx.wic.bz2
+$ bunzip2 -dk -f imx-image-multimedia-xxx.wic.bz2
 ```
 
 <br>
