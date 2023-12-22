@@ -97,10 +97,6 @@ $ zstd -dk imx-image-multimedia-xxx.wic.zst
 
 <br>
 
- **3. Next action to deploy the image**
-  * **To SD Card**
-      * [LEC-IMX8MP Module](02.-How-to-install-Yocto-Image-into-SD-Card#lec-imx8m-plus-supported)
-  * **To eMMC**
-    * [LEC-IMX8MP Module](03.-How-to-install-Yocto-Image-into-eMMC)
-
+ **3. Next action to flashing the image**
+Please refer to [here](https://www.ipi.wiki/pages/imx8mplus-docs?page=index.html#index.html)
  
