@@ -65,7 +65,7 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-hardkn
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
-**For Kirkstone**
+**For kirkstone**
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mp-yocto-kirkstone_1v0.xml
 $ repo sync
