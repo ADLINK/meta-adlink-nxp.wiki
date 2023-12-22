@@ -97,7 +97,7 @@ $ zstd -dk imx-image-multimedia-xxx.wic.zst
 
 <br>
 
- **3. Next action to flashing the image**
+ **3. Next action is flashing the image**
 
 Please refer to [here](https://www.ipi.wiki/pages/imx8mplus-docs?page=index.html#index.html)
  
