@@ -8,8 +8,8 @@ $ sync
 ```
 ### 1.1 Download the latest pre-built Yocto image
 - LEC-IMX6R2<br/>
-  - Quad/Dual SoC [1G]() | [2G]() | [4G]()<br/> 
-  - Solo/Dual Lite SoC [1G]() | [2G]()<br/>
+  - Quad/Dual SoC [1G](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX6R2/Yocto_Release/LEC-iMX6R2_yocto_zeus_BSP_2v1/core-image-weston-imx6r2-lec-imx6-2-1GQ.sdcard) | [2G](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX6R2/Yocto_Release/LEC-iMX6R2_yocto_zeus_BSP_2v1/core-image-weston-imx6r2-lec-imx6-2-2GQ.sdcard) | [4G](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX6R2/Yocto_Release/LEC-iMX6R2_yocto_zeus_BSP_2v1/core-image-weston-imx6r2-lec-imx6-2-4GQP.sdcard)<br/> 
+  - Solo/Dual Lite SoC [1G](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX6R2/Yocto_Release/LEC-iMX6R2_yocto_zeus_BSP_2v1/core-image-weston-imx6r2-lec-imx6-2-1GS.sdcard) | [2G](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX6R2/Yocto_Release/LEC-iMX6R2_yocto_zeus_BSP_2v1/core-image-weston-imx6r2-lec-imx6-2-2GS.sdcard)<br/>
 
 ## 2. Flashing the u-boot image to the SD card
 
