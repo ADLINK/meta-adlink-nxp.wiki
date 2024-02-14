@@ -83,4 +83,4 @@ $ bitbake imx-image-full
 
 ## 3. Flashing the Yocto image
 
-Please refer to [here](https://github.com/kkraman02/meta-adlink-nxp/wiki)
+Please refer to [here](https://github.com/ADLINK/meta-adlink-nxp/wiki)
