@@ -1,15 +1,19 @@
-### Welcome to the ADLINK NXP Yocto wiki!
+# Welcome to the ADLINK NXP Yocto Wiki!
 
+Here you can see the following guidelines for Yocto build and deploying the built Yocto image based on your device.
 
-Here is show you how to use meta-adlink-nxp layer to build & deploy image on SMARC products
-
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/Build-Yocto-for-I%E2%80%90Pi-SMARC-IMX8MP" target="_blank">Build Yocto Image for I-Pi SMARC IMX8MP</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/Build-Yocto-for-IMX8MM" target="_blank">Build Yocto Image for LEC-IMX8MM</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/01-2.-Build-Yocto-Image" target="_blank">Build Yocto Images - LEC-iMX6 / LEC-iMX6R2</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-How-to-install-Yocto-Image-into-SD-Card" target="_blank">How to flash Yocto Image into SD Card</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-eMMC" target="_blank">How to flash Yocto Image into eMMC</a></li>
-</ul>
-
-
-
-
+1. [Building Yocto for LEC-IMX8MP](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8MP)<br/>
+ 1.1 [Flashing Yocto on SD Card](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromSDCard.html#BootFromSDCard.html)<br/>
+ 1.2 [Flashing Yocto on eMMC](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromeMMC.html#BootFromeMMC.html)<br/><br/>
+2. [Building Yocto for LEC-IMX8MM](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8MM)<br/>
+ 2.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX8MM)<br/>
+ 2.2 [Flashing Yocto on eMMC]()<br/><br/>
+3. [Building Yocto for LEC-IMX8M](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8M)<br/>
+ 3.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX8M)<br/>
+ 3.2 [Flashing Yocto on eMMC]()<br/><br/>
+4. [Building Yocto for LEC-IMX6](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX6-LEC%E2%80%90IMX6R2)<br/>
+ 4.1 [Flashing Yocto on SD Card](https://github.com/v/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX6)<br/>
+ 4.2 [Flashing Yocto on eMMC](https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-eMMC)<br/><br/>
+5. [Building Yocto for LEC-IMX6R2](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX6-LEC%E2%80%90IMX6R2)<br/>
+ 5.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX6R2)<br/>
+ 5.2 [Flashing Yocto on eMMC](https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-eMMC)<br/><br/>
