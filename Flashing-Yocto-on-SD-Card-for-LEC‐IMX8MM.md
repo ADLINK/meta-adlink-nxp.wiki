@@ -16,7 +16,7 @@ $ sudo dd if=<u-boot_image>.bin of=/dev/sd<X> status=progress
 $ sync
 ```
 ### 2.1 Download the latest pre-built u-boot image
-- [LEC-IMX8MM]()<br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX8MM/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0/u-boot.rar)<br/>
 
 ## 3. DIP switch/Jumper configuration
 (Under construction)
