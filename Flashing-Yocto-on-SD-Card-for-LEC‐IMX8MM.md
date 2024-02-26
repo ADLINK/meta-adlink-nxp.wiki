@@ -7,7 +7,7 @@ $ sudo dd if=<image_name>.wic of=/dev/sd<X> status=progress
 $ sync
 ```
 ### 1.1 Download the latest pre-built Yocto image
-- [LEC-IMX8MM]()<br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX8MM/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0.zip) <br/>
 
 ## 2. Flashing the u-boot image to the SD card
 
