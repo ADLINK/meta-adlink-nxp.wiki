@@ -19,4 +19,11 @@ $ sync
 - [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX8MM/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0/u-boot.rar)<br/>
 
 ## 3. DIP switch/Jumper configuration
-(Under construction)
+It supports several boot devices on IPI Smarc carrier board .
+
+  * For **IPI SMARC carrier board:** selection of a specific boot device is defined by the switches , as follows:
+    
+    
+    | boot device |  SW1   |   SW2   |   SW3   |   SW4   |
+    | :---------- | :----: | :-----: | :-----: | :-----: |
+    | Carrier SD Card | **OFF** | **ON** | **ON** | **OFF** |
