@@ -7,7 +7,7 @@ Here you can see the following guidelines for Yocto build and deploying the buil
  1.2 [Flashing Yocto on eMMC](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromeMMC.html#BootFromeMMC.html)<br/><br/>
 2. [Building Yocto for LEC-IMX8MM](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8MM)<br/>
  2.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX8MM)<br/>
- 2.2 [Flashing Yocto on eMMC]()<br/><br/>
+ 2.2 [Flashing Yocto on eMMC](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing%E2%80%90Yocto%E2%80%90on%E2%80%90emmc%E2%80%90for%E2%80%90LEC%E2%80%90i.MX8MM)<br/><br/>
 3. [Building Yocto for LEC-IMX8M](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8M)<br/>
  3.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX8M)<br/><br/>
 4. [Building Yocto for LEC-IMX6](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX6-LEC%E2%80%90IMX6R2)<br/>
