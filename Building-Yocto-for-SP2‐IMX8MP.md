@@ -1,0 +1,93 @@
+# 1. Set up a build host environment
+
+1.1 Recommended Hardware for the host
+
+- Intel Core-i7 Processor (>= 4 cores)
+- at least 8GB of Memory
+- at least 500GB Disk sapce
+- Ubuntu 20.04 LTS 64-bit version for Yocto Project Build
+- High-speed network connectivity
+
+1.2 Essential host Packages are required to be installed on your host
+
+```sh
+$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint xterm zstd liblz4-tool curl git python-is-python3
+```
+
+> **Note:** Don't use the root account to build Yocto. it might cause unpredictable errors.
+
+ 1.3 **"Google repo"** packages is required to be installed on your host 
+
+```sh
+$ mkdir ~/bin (this step may not be needed if the bin folder already exists)
+$ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+$ chmod a+x ~/bin/repo
+$ export PATH=${PATH}:~/bin
+```
+
+1.4 Before star to build the source, please make sure that git is set up properly with the commands below
+
+```sh
+$ git config --global user.name "Your Name"
+$ git config --global user.email "Your Email"
+$ git config --list
+```
+
+## 2. Fetch the source from the git location as below
+
+2.1 Create a working directory. we're creating "imx8mp-yocto-bsp".
+
+```sh
+$ mkdir imx8mp-yocto-bsp 
+$ cd imx8mp-yocto-bsp
+```
+
+2.2 Download the required meta-layers.
+
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/sp2-imx-yocto-kirkstone) you can find the available branches and manifest files.
+
+For instance kirkstone branch
+
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0_desktop.xml
+$ repo sync
+```
+cherry-pick some recipes in the meta-openembedded meta-layer
+```sh
+$ cd sources/meta-openembedded/
+$ git cherry-pick 821e2e0cdf582c5079170a90dff4358fa2cac103
+$ git cherry-pick b1a1d376bf7b5435dfb831c6bc384df29c434439
+$ git cherry-pick 290d4729e028a98f18d247f4cfb1fa371df43d1b
+$ cd -
+```
+setup the yocto nxp desktop build environment for sp2-imx8mp
+```sh
+$ EULA=1 DISTRO=imx-desktop-xwayland MACHINE=sp2-imx8mp source adlink-imx-setup-release.sh -b <build_dir>
+```
+
+2.3 Required Setting in conf/local.conf
+
+```sh
+$ vi <build_dir>/conf/local.conf
+
+# set the default background image to adlink
+IMAGE_INSTALL:append = " custom-dconf"
+# accept commercial license for ffmpeg
+LICENSE_FLAGS_ACCEPTED:append = " commercial"
+```
+
+2.4 Build the nxp-desktop image
+
+To build nxp-desktop image without Time Sensitive Network Support, use `imx-image-desktop`
+
+```sh
+$ bitbake imx-image-desktop
+```
+
+> **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
+
+2.5 Image is generated as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
+
+## 3. Flashing the Yocto image
+
+Please refer to [here](https://github.com/ADLINK/meta-adlink-nxp/wiki)
