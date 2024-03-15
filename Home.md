@@ -16,3 +16,6 @@ Here you can see the following guidelines for Yocto build and deploying the buil
 5. [Building Yocto for LEC-IMX6R2](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX6-LEC%E2%80%90IMX6R2)<br/>
  5.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX6R2)<br/>
  5.2 [Flashing Yocto on eMMC](https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-eMMC)<br/><br/>
+6. [Building Yocto/NXP-Desktop for SP2-IMX8MP](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-SP2%E2%80%90IMX8MP)<br/>
+ 6.1 [Flashing Yocto/NXP-Desktop on SD Card](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromSDCard.html#BootFromSDCard.html)<br/>
+ 6.2 [Flashing Yocto/NXP-Desktop on eMMC](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromeMMC.html#BootFromeMMC.html)<br/><br/>
