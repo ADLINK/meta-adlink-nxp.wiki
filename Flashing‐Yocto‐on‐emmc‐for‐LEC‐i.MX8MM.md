@@ -2,10 +2,10 @@
 
 
 ### 1 Download the latest pre-built Yocto image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX8MM/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0.zip) <br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Yocto/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0.zip) <br/>
 
 ### 2. Download the latest pre-built u-boot image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/development/LEC-iMX8MM/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0/flash.bin)<br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Bootloader/u-boot.rar)<br/>
 
 ### 3. Download the uuu tool
 [Click here](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MP/Images/UUU-Tool/UUU_Linux_Users/uuu.zip) to download the UUU tool and extract the files. After extracting the files, copy them to /home directory.
