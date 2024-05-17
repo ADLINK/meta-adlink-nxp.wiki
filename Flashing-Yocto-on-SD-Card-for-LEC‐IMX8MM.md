@@ -21,7 +21,7 @@ $ sync
 ## 3. DIP switch/Jumper configuration
 It supports several boot devices on IPI Smarc carrier board .
 
-  * For **IPI SMARC carrier board:** selection of a specific boot device is defined by the switches , as follows:
+  * For **IPI SMARC plus carrier board:** selection of a specific boot device is defined by the switches , as follows:
     
     
     | boot device |  SW1   |   SW2   |   SW3   |   SW4   |
