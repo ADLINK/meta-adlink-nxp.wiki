@@ -51,10 +51,11 @@ scarthgap branch
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx8mX-yocto-scarthgap_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
+```Shell
 
   2.3 Build the image
 
-```Shell
+
 $ bitbake imx-image-multimedia
 ```
 
