@@ -35,15 +35,22 @@ $ git config --list
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-kirkstone) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-scarthgap) you can find the available branches and manifest files.
 
-For instance kirkstone branch
+kirkstone branch
 
 ```Shell
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mm-yocto-kirkstone_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
+
+scarthgap branch
+
+```Shell
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx8mX-yocto-scarthgap_1v0.xml
+$ repo sync
+$ MACHINE=lec-imx8mm DISTRO=fsl-imx-wayland source adlink-imx-setup-release.sh -b <build_dir>
 
   2.3 Build the image
 
