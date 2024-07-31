@@ -61,7 +61,13 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-mickle
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
+scarthgap branch
 
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx8mX-yocto-scarthgap_1v0.xml
+$ repo sync
+$ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+```
 2.3 Required Setting in conf/local.conf
 
 ```sh
