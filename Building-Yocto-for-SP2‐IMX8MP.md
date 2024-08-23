@@ -52,7 +52,14 @@ For instance kirkstone branch
 $ repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0_desktop.xml
 $ repo sync
 ```
-cherry-pick some recipes in the meta-openembedded meta-layer
+For instance scarthgap branch
+
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-scarthgap -m adlink-sp2-imx8mp-yocto-scarthgap_6.6.23-2.0.0.xml
+$ repo sync
+```
+
+2.2.1 cherry-pick some recipes in the meta-openembedded meta-layer (For kirkstone only)
 ```sh
 $ cd sources/meta-openembedded/
 $ git cherry-pick 821e2e0cdf582c5079170a90dff4358fa2cac103
@@ -60,13 +67,22 @@ $ git cherry-pick b1a1d376bf7b5435dfb831c6bc384df29c434439
 $ git cherry-pick 290d4729e028a98f18d247f4cfb1fa371df43d1b
 $ cd -
 ```
-setup the yocto nxp desktop build environment for sp2-imx8mp
+
+2.3 Setup the yocto build environment for sp2-imx8mp
+
+for kirkstone build:
 ```sh
-$ EULA=1 DISTRO=imx-desktop-xwayland MACHINE=sp2-imx8mp source adlink-imx-setup-release.sh -b <build_dir>
+$ EULA=1 MACHINE=sp2-imx8mp DISTRO=imx-desktop-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
 ```
 
-2.3 Required Setting in conf/local.conf
+for scarthgap build:
+```sh
+$ EULA=1 MACHINE=sp2-imx8mp DISTRO=fsl-imx-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
+```
 
+2.3.1 Required Setting in conf/local.conf
+
+for kirkstone build:
 ```sh
 $ vi <build_dir>/conf/local.conf
 
@@ -76,17 +92,40 @@ IMAGE_INSTALL:append = " custom-dconf"
 LICENSE_FLAGS_ACCEPTED:append = " commercial"
 ```
 
-2.4 Build the nxp-desktop image
+for scarthgap build:
+```sh
+$ vi <build_dir>/conf/local.conf
+# support all LPDDR4 sizes
+UBOOT_EXTRA_CONFIGS = "LPDDR4_ALL"
+# additional packages
+IMAGE_INSTALL:append = " adlink-startup chromium-ozone-wayland python3-pip python3-pyeiq python3-pyqt6 python3-cvui python3-dbr dtc packagegroup-imx-ml usb-mux pwm-beeper usb-hset msgpacker python3-urllib3 uart-mode"
+# mask out bbappend from meta-adlink-demo that are designed for other platforms
+BBMASK += "fdesktop_%.bbappend burn-in-test_5.0.bb wpa-supplicant_%.bbappend bmap-tools_%.bbappend docker-ce_%.bbappend"
+```
 
+2.4 Build the image
+
+for kirkstone build:
 To build nxp-desktop image without Time Sensitive Network Support, use `imx-image-desktop`
 
 ```sh
 $ bitbake imx-image-desktop
 ```
 
+for scarthgap build:
+To build imx-image-full image
+```sh
+$ bitbake imx-image-full
+```
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
+2.5 Image is generated
+
+for kirkstone build:
+   as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
+
+for scarthgap build:
+   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
 
 ## 3. Flashing the Yocto image
 
