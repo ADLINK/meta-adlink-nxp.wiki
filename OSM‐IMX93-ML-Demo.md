@@ -42,7 +42,7 @@ $  cd  /usr/bin/eiq-examples-git/face_recognition
 
 There are two ways to run the face recognition demo
 
-### Using CPU
+### 1.0 Using CPU
 
 Connect the USB camera to USB port  and run the Python example to start face recognition demo.
 
@@ -61,7 +61,7 @@ To Delete the name from the face database:
 Enter the name by pressing the "d" key on the keyboard that is attached to the board.
 
 
-### Using ethos-u Delegate NPU(Hardware Acceleration)
+### 2.0 Using ethos-u Delegate NPU(Hardware Acceleration)
 
 CODE CHANGES (**main.py**):
 
