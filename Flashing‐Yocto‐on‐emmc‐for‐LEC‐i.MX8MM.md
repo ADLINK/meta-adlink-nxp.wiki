@@ -2,10 +2,12 @@
 
 
 ### 1 Download the latest pre-built Yocto image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Yocto/LEC-iMX8MM_ARM_NXP_iMX8M-Mini_1V8.0.0.zip) <br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/Yocto/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731.zip). The provided image is based on latest version (Yocto Scartgap)
+- This image made for I-Pi SMARC Carrier + LEC-IMX8MM Module.
 
 ### 2. Download the latest pre-built u-boot image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Bootloader/u-boot.rar)<br/>
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/BootLoader/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731_UBoot.zip). The provided u-boot image is based on latest version (Yocto Scartgap)
+- This image made for I-Pi SMARC Carrier + LEC-IMX8MM Module.
 
 ### 3. Download the uuu tool
 [Click here](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MP/Images/UUU-Tool/UUU_Linux_Users/uuu.zip) to download the UUU tool and extract the files. After extracting the files, copy them to /home directory.
