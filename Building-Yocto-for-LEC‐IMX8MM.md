@@ -27,7 +27,7 @@ $ chmod a+x ~/bin/repo
 $ export PATH=${PATH}:~/bin
 ```
 
-1.4 Before star to build the source, please make sure that git is set up properly with the commands below
+1.4 Before start to build the source, please make sure that git is set up properly with the commands below
 
 ```sh
 $ git config --global user.name "Your Name"
