@@ -2,11 +2,11 @@
 
 
 ### 1 Download the latest pre-built Yocto image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/Yocto/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731.zip). The provided image is based on latest version (Yocto Scartgap)
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/Yocto/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731.zip). The provided image is based on latest version (Yocto Scarthgap)
 - This image made for I-Pi SMARC Carrier + LEC-IMX8MM Module.
 
 ### 2. Download the latest pre-built u-boot image
-- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/BootLoader/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731_UBoot.zip). The provided u-boot image is based on latest version (Yocto Scartgap)
+- [LEC-IMX8MM](https://hq0epm0west0us0storage.blob.core.windows.net/$web/public/SMARC/LEC-iMX8MM/Images/BootLoader/adlink-lec-imx8mm-2G_4G-yocto-scarthgap_V2_R1_240731_UBoot.zip). The provided u-boot image is based on latest version (Yocto Scarthgap)
 - This image made for I-Pi SMARC Carrier + LEC-IMX8MM Module.
 
 ### 3. Download the uuu tool
