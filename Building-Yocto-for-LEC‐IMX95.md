@@ -57,13 +57,8 @@ $ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -
 ```
 
 
-2.4 Build the image
+2.3 Build the image
 
-To build without Qt 6 and machine learning, use `imx-image-multimedia`
-
-```sh
-$ bitbake imx-image-multimedia
-```
 
 To build with Qt 6 and machine learning, use `imx-image-full`
 
@@ -73,5 +68,5 @@ $ bitbake imx-image-full
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated as `imx-image-full-lec-imx95-*.wic` in `<build_dir>/tmp/deploy/image/lec-imx95/`. 
+2.4 Image is generated as `imx-image-full-lec-imx95-*.wic` in `<build_dir>/tmp/deploy/image/lec-imx95/`. 
 
