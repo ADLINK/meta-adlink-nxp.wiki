@@ -8,7 +8,7 @@
 - Ubuntu 20.04 LTS 64-bit version for Yocto Project Build
 - High-speed network connectivity
 
-Note: The I-Pi SMARC Carrier and LEC-IMX8MM Module were used for this build's development and testing.
+**Note:** The I-Pi SMARC Carrier and LEC-IMX8MM Module were used for this build's development and testing.
 
 1.2 Essential host Packages are required to be installed on your host 
 
