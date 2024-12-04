@@ -56,6 +56,13 @@ $ repo sync
 $ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
 
+scarthgap branch
+
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-osm-imx93-yocto-scarthgap_1v0.xml
+$ repo sync
+$ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+```
 
 2.4 Build the image
 
