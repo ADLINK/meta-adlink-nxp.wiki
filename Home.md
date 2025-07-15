@@ -23,3 +23,4 @@ Here you can see the following guidelines for Yocto build and deploying the buil
  1.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-How-to-install-Yocto-Image-into-SD-Card)<br/><br/>
 8. [Building Yocto for LEC-IMX95](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX95)<br/>
  1.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-How-to-install-Yocto-Image-into-SD-Card)<br/>
+ 1.2 [Building Yocto for LLM Demo](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-and-Test-instructions-for-LLM--Demo-Yocto-Image)<br/> 
