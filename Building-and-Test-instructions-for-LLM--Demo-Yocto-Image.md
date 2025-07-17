@@ -60,12 +60,12 @@ $ NEUTRON_EIQ_DEMO=1 MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx
 2.3 Build the image
 
 ```sh
-$ bitbake imx-image-full
+$ bitbake imx-image-full-eiq-genai-flow-dep
 ```
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.4 Image is generated as `imx-image-full-lec-imx95-*.wic` in `<build_dir>/tmp/deploy/image/lec-imx95/`. 
+2.4 Image is generated as `imx-image-full-eiq-genai-flow-dep-lec-imx95*.wic` in `<build_dir>/tmp/deploy/image/lec-imx95/`. 
 
 ## 3. Flash the Image as mentioned in [here](https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-How-to-install-Yocto-Image-into-SD-Card)
 ## 4. Test Instructions
