@@ -77,6 +77,8 @@ $ bitbake imx-image-full-eiq-genai-flow-dep
 4.3 Run the below commands to perform the testing 
 
 TEST1:- [run_default_demo] 
+
+Note: Please use "lec-imx95-neutron.dtb" in uboot, check the "fdtfile" environment variable in u-boot prompt
 ```sh
 $ cd /home
 $ ./eiq_genai_flow 
