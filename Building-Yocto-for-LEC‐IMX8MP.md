@@ -79,7 +79,7 @@ UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 # set the Below Config for 6G DDR4 Support
 UBOOT_EXTRA_CONFIGS = "LPDDR4_6GB"
 
-#Comment the "CONFIG_IMX8M_DRAM_INLINE_ECC" in  <build_dir>/sources/meta-adlink-nxp/recipes-bsp/u-boot/u-boot-imx/lec-imx8mp/adlink_lec8mp_defconfig file, like below
+# For 6G DDR: Comment the "CONFIG_IMX8M_DRAM_INLINE_ECC" in  <build_dir>/sources/meta-adlink-nxp/recipes-bsp/u-boot/u-boot-imx/lec-imx8mp/adlink_lec8mp_defconfig file, like below
 
 $ #CONFIG_IMX8M_DRAM_INLINE_ECC
 
