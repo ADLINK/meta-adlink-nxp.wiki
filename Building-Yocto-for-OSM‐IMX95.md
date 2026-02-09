@@ -39,8 +39,8 @@ $ git config --list
 2.1 Create a working directory. we're creating "imx95-yocto-bsp".
 
 ```sh
-$ mkdir imx95-yocto-bsp 
-$ cd imx95-yocto-bsp
+$ mkdir osm-imx95-yocto
+$ cd osm-imx95-yocto
 ```
 
 2.2 Download the required meta-layers.
@@ -54,7 +54,7 @@ Follow Below instructions for OSM-i.MX95 Module
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-osm-imx95-yocto-scarthgap_1v0.xml
 $ repo sync
-$ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+$ MACHINE=osm-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
 
 2.3 Build the image
