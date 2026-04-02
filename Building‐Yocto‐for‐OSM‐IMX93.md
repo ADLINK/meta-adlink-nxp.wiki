@@ -7,6 +7,7 @@
 - at least 500GB Disk sapce
 - Ubuntu 22.04 LTS 64-bit version for Yocto Project Build
 - High-speed network connectivity
+- swapfile 32GB minimum
 
 1.2 Essential host Packages are required to be installed on your host 
 
