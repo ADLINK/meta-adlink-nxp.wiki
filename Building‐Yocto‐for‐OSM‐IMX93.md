@@ -2,7 +2,7 @@
 
 1.1 Recommended Hardware for the host
 
-- Intel Core Processor (>= 8 cores)
+- Intel Core Processor (>= 16 cores)
 - at least 32GB of Memory
 - at least 500GB Disk sapce
 - Ubuntu 22.04 LTS 64-bit version for Yocto Project Build
