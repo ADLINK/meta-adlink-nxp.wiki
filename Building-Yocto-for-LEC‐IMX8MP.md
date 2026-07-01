@@ -74,6 +74,7 @@ $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh 
 $ vi <build_dir>/conf/local.conf
 
 
+
 # sets the LPDDR4 DRAM size, available options are: LPDDR4_2GB, LPDDR4_2GK, LPDDR4_4GB, LPDDR4_8GB
 UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 
