@@ -73,6 +73,7 @@ $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh 
 ```sh
 $ vi <build_dir>/conf/local.conf
 
+
 # sets the LPDDR4 DRAM size, available options are: LPDDR4_2GB, LPDDR4_2GK, LPDDR4_4GB, LPDDR4_8GB
 UBOOT_EXTRA_CONFIGS = "LPDDR4_2GB"
 
@@ -82,6 +83,10 @@ UBOOT_EXTRA_CONFIGS = "LPDDR4_6GB"
 # For 6G DDR: Comment the "CONFIG_IMX8M_DRAM_INLINE_ECC" in  <build_dir>/sources/meta-adlink-nxp/recipes-bsp/u-boot/u-boot-imx/lec-imx8mp/adlink_lec8mp_defconfig file, like below
 
 $ #CONFIG_IMX8M_DRAM_INLINE_ECC
+
+# For Kirkstone Branch only ,If your module i.MX8MP module is  B1 version, please set the below variable 
+
+SUPPORT_LECIMX8MP_B1 = "1" 
 
 ```
 
