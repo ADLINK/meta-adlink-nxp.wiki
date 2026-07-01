@@ -85,7 +85,7 @@ UBOOT_EXTRA_CONFIGS = "LPDDR4_6GB"
 
 $ #CONFIG_IMX8M_DRAM_INLINE_ECC
 
-# For Kirkstone Branch only ,If your module i.MX8MP module is  B1 version, please set the below variable 
+# For Kirkstone Branch only ,If your module i.MX8MP is B1 version, please set the below variable 
 
 SUPPORT_LECIMX8MP_B1 = "1" 
 
