@@ -49,20 +49,24 @@ $ cd imx95-yocto-bsp
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-scarthgap) you can find the available branches and manifest files.
 
 
-scarthgap branch
 
 Follow Below instructions for LEC-i.MX95 A1 Module
+
+scarthgap branch
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx95-yocto-scarthgap_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
 Follow Below instructions for LEC-i.MX95 B0 Module
+
+scarthgap branch
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx95-yocto-scarthgap_2v0.xml
 $ repo sync
 $ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
+wrynose branch
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-imx95-yocto-wrynose_1v0.xml
 $ repo sync
