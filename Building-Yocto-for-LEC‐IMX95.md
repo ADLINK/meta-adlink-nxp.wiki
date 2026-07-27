@@ -63,6 +63,11 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarth
 $ repo sync
 $ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-imx95-yocto-wrynose_1v0.xml
+$ repo sync
+$ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+```
 
 2.3 Build the image
 
