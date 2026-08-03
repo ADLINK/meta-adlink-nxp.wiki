@@ -6,13 +6,13 @@ Base on Yocto Building Guide, for example [Building Yocto for SP2-IMX8MP](https:
 
 ### Modification to Step 2.3: HAB Setup the yocto build environment for sp2-imx8mp
 
-```
-    $ **HAB=1** EULA=1 MACHINE=sp2-imx8mp DISTRO=imx-desktop-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
+<pre><code>
+    $ <b>HAB=1</b> EULA=1 MACHINE=sp2-imx8mp DISTRO=imx-desktop-xwayland BUILD=&lt;build_dir&gt; source adlink-imx-setup-release.sh
 
     => Append hab to EXTRA_IMAGE_FEATURES in local.conf (which in turn, set CONFIG_IMX_HAB=y for u-boot build configuration)
     => hook meta-adlink-hab meta layer to bblayer.conf
     => set HAB_VER to habv4 in local.conf
-```
+</code></pre>
 
 ### Modification to Step 2.3.1: Required setting in conf/bblayer.conf
 
@@ -72,3 +72,34 @@ Manually modify CA-Certificates repository setting for imx-boot and linux-imx re
 [**]: U-boot commands to burn hashed PKI keys to the NXP IMX8 SOC's one-time programmable fuse.
 
 ## Technical Details of meta-adlink-hab meta-layer
+
+### Modification to imx-boox recipe
+
+imx-boox_%.bbappend:
+
+include imx-boot-hab.inc if hab is defined within IMAGE_FEATURES
+
+imx-boot-hab.inc:
+
+- add mx8m_create_csf.sh mx8m_template.csf mx8_create_csf.sh mx8_template.csf mx8_create_fuse_commands.sh scripts to the recipe
+- modify SRC_URI to also download ca certificates (specified by CACERT_REPO, CACERT_BRANCH, CACERT_DEST, SRCREV_cacert, CACERT_SRC variables)
+- generate CST keys, crts, and ca if existing certificates do not exist
+- generate table.bin and fuse.bin if they do not exist
+- modify soc.mak script from imx-mkimage to specify platform-specific u-boot dtb (sp2-imx8mp's u-boot device tree)
+- create sign_flash_habv4 function that utilize mx8m_create_csf.sh to calculate spl and fit offsets.
+- sign flash bin, and generate u-boot fuse command at the end of the do_compile task
+
+### Modification to linux-imx recipe
+
+linux-imx_%.bbappend:
+
+include linux-imx-hab.inc if hab is defined within IMAGE_FEATURES
+
+linux-imx-hab.inc:
+
+- add genIVT perl script, default.csf, mx8_template.csf template, mx8_create_csf.sh, and align_image.sh to the recipe
+- modify SRC_URI to also download ca certificates (specified by CACERT_REPO, CACERT_BRANCH, CACERT_DEST, SRCREV_cacert, CACERT_SRC variables)
+- Recycle and re-use SRK table and fuse table from imx-boot
+- create a sign_kernel_habv4 function to 1. Read Kernel Image Size, 2. Pad Kernel Image, 3. Generate IVT using genIVT perl script, 4. append ivt.bin at the end of padded kernel Image, 5. create csf file for signing, 6. create signature, 7. Attach signature to signed kernel Image.
+- sign the kernel image after do_compile task
+
