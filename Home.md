@@ -34,3 +34,7 @@ Below you will find the instructions for how to build and flash the OS for the s
 9. [Building Yocto for LEC-IMX6R2](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX6-LEC%E2%80%90IMX6R2) <br/>
  9.1 [Flashing Yocto on SD Card](https://github.com/ADLINK/meta-adlink-nxp/wiki/Flashing-Yocto-on-SD-Card-for-LEC%E2%80%90IMX6R2) <br/>
  9.2 [Flashing Yocto on eMMC](https://github.com/ADLINK/meta-adlink-nxp/wiki/03.-How-to-install-Yocto-Image-into-eMMC) <br/>
+ 
+Additional Yocto Build Features
+
+[Enable HABv4 Secure Boot to Yocto Build](https://github.com/ADLINK/meta-adlink-nxp/wiki/Enable-HABV4-Secure-Boot-to-Yocto-Build)
