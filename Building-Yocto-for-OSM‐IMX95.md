@@ -51,7 +51,7 @@ $ cd osm-imx95-yocto
 
 scarthgap branch
 
-Follow Below instructions for OSM-i.MX95 B0 Module
+Follow Below instructions for OSM-i.MX95 B0 (PIMX & MIMX) Module
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-osm-imx95-yocto-scarthgap_1v0.xml
 $ repo sync
