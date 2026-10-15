@@ -47,17 +47,9 @@ $ cd imx8mp-yocto-bsp
 
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-scarthgap) you can find the available branches and manifest files.
 
-kirkstone branch
-
+wrynose branch
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-kirkstone -m adlink-lec-imx8mp-yocto-kirkstone_1v0.xml
-$ repo sync
-$ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
-```
-mickledore branch
-
-```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-mickledore -m adlink-lec-imx8mp-yocto-mickledore_1v0.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-yocto-wrynose_1v0.xml
 $ repo sync
 $ MACHINE=lec-imx8mp DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
@@ -85,9 +77,9 @@ UBOOT_EXTRA_CONFIGS = "LPDDR4_6GB"
 
 $ #CONFIG_IMX8M_DRAM_INLINE_ECC
 
-# For Kirkstone Branch only ,If your module i.MX8MP is B1 version, please set the below variable 
+# For Wrynose Branch only ,If your module i.MX8MP is R2 version, please set the below variable 
 
-SUPPORT_LECIMX8MP_B1 = "1" 
+SUPPORT_LECIMX8MP_R2 = "1" 
 
 ```
 
