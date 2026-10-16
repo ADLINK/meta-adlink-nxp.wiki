@@ -49,18 +49,18 @@ $ cd imx93-yocto-bsp
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-mickledore) you can find the available branches and manifest files.
 
 
-mickledore branch
-
-```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-mickledore -m adlink-osm-imx93-yocto-mickledore_1v0.xml
-$ repo sync
-$ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
-```
-
 scarthgap branch
 
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-osm-imx93-yocto-scarthgap_1v0.xml
+$ repo sync
+$ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+```
+
+wrynose branch
+
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-imx-yocto-wrynose_1v0.xml
 $ repo sync
 $ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
