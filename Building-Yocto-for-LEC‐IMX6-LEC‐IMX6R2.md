@@ -74,6 +74,26 @@ $ cd imx-yocto-bsp
   $ cd ..
   ```
 
+- **LEC-iMX6 with Wrynose**
+
+  ```
+  $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-imx-yocto-wrynose_1v0.xml
+  $ repo sync
+  $ MACHINE=lec-imx6 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+  ```
+
+
+2.4 Required Setting in conf/local.conf to build **LEC-iMX61-2G**
+
+ ```
+  $ vi <build_dir>/conf/local.conf
+
+  # sets the DDR3L DRAM size, available options are: DDR3L_2GB
+  UBOOT_EXTRA_CONFIGS = "DDR3L_2GB"
+
+ ```
+
+
 
 
   To clone the **meta-adlink-sema** layer ([What is SEMA?](https://adlinktech.github.io/sema-doc/#/README)): (Only support LEC-iMX6R2/LEC-iMX6)
@@ -122,6 +142,7 @@ $ cd imx-yocto-bsp
 | ------------------------------------------------------------ | ------------ | -------------------------------- |
 | LEC-iMX6R2 with the core + wayland weston desktop (GUI) \+ SEMA | zeus         | bitbake core-image-weston-imx6r2 |
 | LEC-iMX6 with the core + wayland weston desktop (GUI) \+ SEMA | zeus         | bitbake core-image-weston-imx6   |
+| LEC-iMX6 with Qt 6 and machine learning                      | wrynose      | bitbake imx-image-full           |
 
 <BR>
 
