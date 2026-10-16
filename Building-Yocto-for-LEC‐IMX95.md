@@ -62,7 +62,7 @@ Follow Below instructions for LEC-i.MX95 B0 Module
 
 scarthgap branch
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-yocto-scarthgap_2v0.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-lec-imx95-yocto-scarthgap_2v0.xml
 $ repo sync
 $ MACHINE=lec-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
