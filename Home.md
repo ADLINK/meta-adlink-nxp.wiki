@@ -16,7 +16,7 @@ Below you will find the instructions for how to build and flash the OS for the s
  4.1 [Flashing Yocto/NXP-Desktop on SD Card](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromSDCard.html#BootFromSDCard.html) <br/>
  4.2 [Flashing Yocto/NXP-Desktop on eMMC](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromeMMC.html#BootFromeMMC.html) <br/>
 
-5. [Building Yocto for LEC-IMX8MP](https://github.com/ADLINK/meta-adlink-nxp/wiki/Building-Yocto-for-LEC%E2%80%90IMX8MP&LEC%E2%80%90IMX8MP%E2%80%90R2) <br/>
+5. [Building Yocto for LEC-IMX8MP](https://github.com/ADLINK/meta-adlink-nxp/wiki/Build-Yocto-for-I%E2%80%90Pi-SMARC-IMX8MP) <br/>
  5.1 [Flashing Yocto on SD Card](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromSDCard.html#BootFromSDCard.html) <br/>
  5.2 [Flashing Yocto on eMMC](https://www.ipi.wiki/pages/imx8mplus-docs?page=BootFromeMMC.html#BootFromeMMC.html) <br/>
 
