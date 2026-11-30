@@ -84,7 +84,7 @@ $ EULA=1 MACHINE=sp2-imx8mp DISTRO=fsl-imx-xwayland BUILD=<build_dir> source adl
 ```sh
 $ vi <build_dir>/conf/bblayer.conf
 # add the meta-adlink-demo layer
-BBLAYER += "${BSPDIR}/sources/meta-adlink-demo"
+BBLAYERS += "${BSPDIR}/sources/meta-adlink-demo"
 ```
 
 2.3.2 Required Setting in conf/local.conf
@@ -129,10 +129,10 @@ $ bitbake imx-image-full
 2.5 Image is generated
 
 for kirkstone build:
-   as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
+   as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 
 for scarthgap build:
-   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/image/sp2-imx8mp/`.
+   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 
 ## 3. Flashing the Yocto image
 
