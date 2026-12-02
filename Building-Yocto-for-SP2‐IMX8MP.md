@@ -38,10 +38,7 @@ jenkins@1c0d62128e1b:~/workspace$
  1.3 **"Google repo"** packages is required to be installed on your host 
 
 ```sh
-$ mkdir ~/bin (this step may not be needed if the bin folder already exists)
-$ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
-$ chmod a+x ~/bin/repo
-$ export PATH=${PATH}:~/bin
+$ git clone https://gerrit.googlesource.com/git-repo
 ```
 
 1.4 Before star to build the source, please make sure that git is set up properly with the commands below
@@ -68,8 +65,8 @@ $ cd imx8mp-yocto-bsp
 For instance kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0_desktop.xml
-$ repo sync
+$ ./git-repo/repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0_desktop.xml
+$ ./git-repo/repo sync
 ```
 For instance scarthgap branch
 
