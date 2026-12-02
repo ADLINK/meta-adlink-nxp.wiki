@@ -71,8 +71,8 @@ $ ./git-repo/repo sync
 For instance scarthgap branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-scarthgap -m adlink-sp2-imx8mp-yocto-scarthgap_6.6.23-2.0.0.xml
-$ repo sync
+$ ./git-repo/repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-scarthgap -m adlink-sp2-imx8mp-yocto-scarthgap_6.6.23-2.0.0.xml
+$ ./git-repo/repo sync
 ```
 
 2.2.1 cherry-pick some recipes in the meta-openembedded meta-layer (For kirkstone only)
