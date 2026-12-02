@@ -16,6 +16,25 @@ $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib bu
 
 > **Note:** Don't use the root account to build Yocto. it might cause unpredictable errors.
 
+1.2.1 Use a Pre-built Docker Container
+
+Instead of setting the host packages in your native host machine. You can use a docker container instead. The pre-built yocto-builder has been up-streamed to docker hub. (https://hub.docker.com/r/adlink/yocto-builder).
+```sh
+$ docker pull adlink/yocto-builder:latest
+$ docker run -it -u jenkins -v <your-workspace-directory>:/home/jenkins/workspace adlink/yocto-builder bash
+```
+Once you are inside the container, you may carry on the following steps.
+
+e.g.
+```sh
+$ docker run -it -u jenkins -v /mnt/cache/builds/workspace:/home/jenkins/workspace adlink/yocto-builder bash
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+jenkins@1c0d62128e1b:~/layers$ cd ~/workspace/
+jenkins@1c0d62128e1b:~/workspace$ 
+```
+
  1.3 **"Google repo"** packages is required to be installed on your host 
 
 ```sh
