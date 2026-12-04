@@ -62,10 +62,16 @@ $ cd imx8mp-yocto-bsp
 
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/sp2-imx-yocto-kirkstone) you can find the available branches and manifest files.
 
-For instance kirkstone branch
+For instance kirkstone nxp-desktop branch
 
 ```sh
 $ ./git-repo/repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0_desktop.xml
+$ ./git-repo/repo sync
+```
+For instance kirkstone branch
+
+```sh
+$ ./git-repo/repo init -u https://github.com/ADLINK/adlink-manifest.git -b sp2-imx-yocto-kirkstone -m adlink-sp2-imx8mp-yocto-kirkstone_5.15.71-2.2.0.xml
 $ ./git-repo/repo sync
 ```
 For instance scarthgap branch
@@ -83,14 +89,21 @@ $ git cherry-pick b1a1d376bf7b5435dfb831c6bc384df29c434439
 $ git cherry-pick 290d4729e028a98f18d247f4cfb1fa371df43d1b
 $ cd -
 ```
+2.2.2 replace recipe errors in other meta-layer
+```sh
+$ sed -e 's,"install_demo," install_demo,g' -i sources/meta-nxp-demo-experience/recipes-fsl/images/imx-image-full.bbappend
+```
 
 2.3 Setup the yocto build environment for sp2-imx8mp
 
-for kirkstone build:
+for kirkstone nxp-desktop build:
 ```sh
 $ EULA=1 MACHINE=sp2-imx8mp DISTRO=imx-desktop-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
 ```
-
+for kirkstone build:
+```sh
+$ EULA=1 MACHINE=sp2-imx8mp DISTRO=fsl-imx-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
+```
 for scarthgap build:
 ```sh
 $ EULA=1 MACHINE=sp2-imx8mp DISTRO=fsl-imx-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
@@ -128,13 +141,17 @@ BBMASK += "fdesktop_%.bbappend burn-in-test_5.0.bb wpa-supplicant_%.bbappend bma
 
 2.4 Build the image
 
-for kirkstone build:
+for kirkstone nxp-desktop build:
 To build nxp-desktop image without Time Sensitive Network Support, use `imx-image-desktop`
 
 ```sh
 $ bitbake imx-image-desktop
 ```
-
+for kirkstone build:
+To build imx-image-full image
+```sh
+$ bitbake imx-image-full
+```
 for scarthgap build:
 To build imx-image-full image
 ```sh
@@ -144,8 +161,11 @@ $ bitbake imx-image-full
 
 2.5 Image is generated
 
-for kirkstone build:
+for kirkstone nxp-desktop build:
    as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
+
+for kirkstone build:
+   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 
 for scarthgap build:
    as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
