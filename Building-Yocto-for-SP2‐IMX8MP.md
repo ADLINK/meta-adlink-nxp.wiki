@@ -175,6 +175,7 @@ for scarthgap build:
    as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 
 2.6 Resolving Failed gitsm fetches if some submodules repository was down.
+
 For nnshark's submodule common, add the following to local.conf:
 ```sh
 SRC_URI:pn-nnshark = "git://github.com/nxp-imx/nnshark.git;protocol=https;name=main;destsuffix=git;branch=2021.10.imx \
