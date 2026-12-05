@@ -163,18 +163,7 @@ $ bitbake imx-image-full
 ```
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated
-
-for kirkstone nxp-desktop build:
-   as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
-
-for kirkstone build:
-   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
-
-for scarthgap build:
-   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
-
-2.6 Resolving Failed gitsm fetches if some submodules repository was down.
+2.5 Resolving Failed gitsm fetches if some submodules repository was down.
 
 For nnshark's submodule common, add the following to local.conf:
 ```sh
@@ -192,6 +181,17 @@ $ touch github.com.microsoft.onnxruntime-tvm.git.done
 $ git clone --mirror <alternative submodule repoitory> github.com.microsoft.onnxruntime-extensions.git
 $ touch github.com.microsoft.onnxruntime-extensions.git.done
 ```
+
+2.6 Image is generated
+
+for kirkstone nxp-desktop build:
+   as `imx-image-desktop-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
+
+for kirkstone build:
+   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
+
+for scarthgap build:
+   as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 ## 3. Flashing the Yocto image
 
 Please refer to [here](https://github.com/ADLINK/meta-adlink-nxp/wiki)
