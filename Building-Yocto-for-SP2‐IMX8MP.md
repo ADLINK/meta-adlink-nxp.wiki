@@ -174,6 +174,23 @@ for kirkstone build:
 for scarthgap build:
    as `imx-image-full-sp2-imx8mp.rootfs.wic` in `<build_dir>/tmp/deploy/images/sp2-imx8mp/`.
 
+2.6 Resolving Failed gitsm fetches if some submodules repository was down.
+For nnshark's submodule common, add the following to local.conf:
+```sh
+SRC_URI:pn-nnshark = "git://github.com/nxp-imx/nnshark.git;protocol=https;name=main;destsuffix=git;branch=2021.10.imx \
+git://github.com/GStreamer/common.git;protocol=https;name=common;destsuffix=git/common;nobranch=1 "
+SRCREV_FORMAT:pn-nnshark = "main_common"
+SRCREV_main:pn-nnshark = "c815749eac865bfb7175c61ed13093e6837aea6f"
+SRCREV_common:pn-nnshark = "52adcdb89a9eb527df38c569539d95c1c7aeda6e"
+```
+For onnxruntime-tvm, and onnxruntime-extensions, do the following
+```sh
+$ cd ${DL_DIR}/git2
+$ git clone --mirror <alternative submodule repoitory> github.com.microsoft.tvm.git
+$ touch github.com.microsoft.onnxruntime-tvm.git.done
+$ git clone --mirror <alternative submodule repoitory> github.com.microsoft.onnxruntime-extensions.git
+$ touch github.com.microsoft.onnxruntime-extensions.git.done
+```
 ## 3. Flashing the Yocto image
 
 Please refer to [here](https://github.com/ADLINK/meta-adlink-nxp/wiki)
