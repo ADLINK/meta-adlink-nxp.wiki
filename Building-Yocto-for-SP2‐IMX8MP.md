@@ -48,7 +48,11 @@ $ git config --global user.name "Your Name"
 $ git config --global user.email "Your Email"
 $ git config --list
 ```
-
+1.5 Make sure you to gather public SSH host keys from remote servers without requiring login access or authentication
+```sh
+$ ssh-keyscan -H github.com >> ~/.ssh/known_hosts
+$ ssh-keyscan -H gitlab.com >> ~/.ssh/known_hosts
+```
 ## 2. Fetch the source from the git location as below
 
 2.1 Create a working directory. we're creating "imx8mp-yocto-bsp".
