@@ -173,7 +173,7 @@ SRCREV_FORMAT:pn-nnshark = "main_common"
 SRCREV_main:pn-nnshark = "c815749eac865bfb7175c61ed13093e6837aea6f"
 SRCREV_common:pn-nnshark = "52adcdb89a9eb527df38c569539d95c1c7aeda6e"
 ```
-For onnxruntime-tvm, and onnxruntime-extensions, for onnxruntime do the following
+Submodules onnxruntime-tvm and onnxruntime-extensions for onnxruntime failed to fetch, do the following
 ```sh
 $ cd ${DL_DIR}/git2
 $ git clone --mirror <alternative submodule repoitory> github.com.microsoft.tvm.git
