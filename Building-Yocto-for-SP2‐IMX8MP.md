@@ -113,14 +113,7 @@ for scarthgap build:
 $ EULA=1 MACHINE=sp2-imx8mp DISTRO=fsl-imx-xwayland BUILD=<build_dir> source adlink-imx-setup-release.sh
 ```
 
-2.3.1 Required setting in conf/bblayer.conf (scarthgap only)
-```sh
-$ vi <build_dir>/conf/bblayer.conf
-# add the meta-adlink-demo layer
-BBLAYERS += "${BSPDIR}/sources/meta-adlink-demo"
-```
-
-2.3.2 Required Setting in conf/local.conf
+2.3.1 Required Setting in conf/local.conf
 
 for kirkstone build:
 ```sh
