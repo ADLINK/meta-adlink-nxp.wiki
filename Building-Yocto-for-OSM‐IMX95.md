@@ -46,7 +46,7 @@ $ cd osm-imx95-yocto
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-scarthgap) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-imx-yocto-wrynose) you can find the available branches and manifest files.
 
 
 scarthgap branch
@@ -54,6 +54,14 @@ scarthgap branch
 Follow Below instructions for OSM-i.MX95 B0 (PIMX & MIMX) Module
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-scarthgap -m adlink-osm-imx95-yocto-scarthgap_1v0.xml
+$ repo sync
+$ MACHINE=osm-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
+```
+wrynose branch
+
+Follow Below instructions for OSM-i.MX95 B0 (PIMX & MIMX) Module
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynose -m adlink-lec-imx-yocto-wrynose_1v0.xml
 $ repo sync
 $ MACHINE=osm-imx95 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
