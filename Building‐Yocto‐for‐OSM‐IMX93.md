@@ -94,3 +94,6 @@ $ bitbake imx-image-full
 2.5 Image is generated as `imx-image-full-osm-imx93.wic` in `<build_dir>/tmp/deploy/image/osm-imx93/`. 
 
 2.6 **ML Demo** [click here](https://github.com/ADLINK/meta-adlink-nxp/wiki/OSM%E2%80%90IMX93-ML-Demo)
+## 3. Flashing the Yocto image
+ 
+Please refer to [here](https://www.ipi.wiki/pages/imx93-docs?page=YoctoFlash.html)
