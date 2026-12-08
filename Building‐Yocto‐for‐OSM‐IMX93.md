@@ -64,6 +64,16 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-imx-yocto-wrynos
 $ repo sync
 $ MACHINE=osm-imx93 DISTRO=fsl-imx-xwayland source adlink-imx-setup-release.sh -b <build_dir>
 ```
+2.3 Required Setting in conf/local.conf (512MB module only)
+ 
+> **Note:** 512MB LPDDR4X support is available on the **scarthgap** branch only. Skip this step if you are building for the standard 2GB OSM-IMX93 module.
+ 
+```sh
+$ vi <build_dir>/conf/local.conf
+ 
+# For the OSM-IMX93 512MB LPDDR4X module, add the line below
+UBOOT_EXTRA_CONFIGS = "LPDDR4_512MB"
+```
 
 2.4 Build the image
 
@@ -81,6 +91,6 @@ $ bitbake imx-image-full
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated as `imx-image-full-osm-imx93.wic` in `<build_dir>/tmp/deploy/image/lec-imx8mp/`. 
+2.5 Image is generated as `imx-image-full-osm-imx93.wic` in `<build_dir>/tmp/deploy/image/osm-imx93/`. 
 
 2.6 **ML Demo** [click here](https://github.com/ADLINK/meta-adlink-nxp/wiki/OSM%E2%80%90IMX93-ML-Demo)
