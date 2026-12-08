@@ -86,3 +86,6 @@ $ bitbake imx-image-full
 
 2.4 Image is generated as `imx-image-full-lec-imx95-*.wic` in `<build_dir>/tmp/deploy/image/lec-imx95/`. 
 
+## 3. Flashing the Yocto image
+
+Please refer to [here](https://www.ipi.wiki/pages/imx95-docs?page=YoctoFlash.html#YoctoFlash.html)
